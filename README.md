@@ -19,5 +19,5 @@ Built with [`sentence-transformers`](https://www.sbert.net/), it provides semant
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/abhirajkochale/ai-resume-screening.git
+git clone https://github.com/abhirajkochale/AI-resume-screening.git
 cd ai-resume-screening
